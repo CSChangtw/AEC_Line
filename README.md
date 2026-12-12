@@ -2,6 +2,11 @@
 
 以 LINE 官方帳號＋Google Apps Script 打造的工地管理系統，不需自架伺服器。署名：AI土建工程應用。
 
+## 線上瀏覽
+- 首頁：https://cschangtw.github.io/AEC_Line/
+- 技術手冊：https://cschangtw.github.io/AEC_Line/docs/manual.html
+- 技術報告：https://cschangtw.github.io/AEC_Line/docs/report.html
+
 ## 功能
 - 工地日報（天氣依預報預填）、自主檢查與缺失追蹤、異常通報、工具箱簽到
 - 叫料與澆置紀錄、機具預約、業主報修與客變、進度公告
@@ -14,8 +19,8 @@
 | `gas/` | Apps Script 程式（10 個 `.gs`、`Form.html`、`appsscript.json`） |
 | `richmenu/` | 4 套圖文選單圖片（訪客、員工、協力廠商、業主） |
 | `SYSTEM.md` | 系統設計說明：架構、資料表、指令碼屬性、限制 |
-| `docs/營造業LINE官方帳號設計與部署技術手冊.html` | 設計與部署技術手冊（單一 HTML，可離線開啟） |
-| `docs/Claude Code規劃設計營造業LINE官方帳號系統_技術報告.html` | 方法流程與作業步驟技術報告 |
+| `docs/manual.html` | 設計與部署技術手冊（單一 HTML，可離線開啟） |
+| `docs/report.html` | 方法流程與作業步驟技術報告 |
 | `subtitles/` | 4 支 9:16 教學影片的 SRT 字幕（影片未納入儲存庫） |
 
 ## 部署摘要
